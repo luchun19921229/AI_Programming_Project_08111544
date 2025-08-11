@@ -1,0 +1,8 @@
+# Exclude large files and sensitive directories
+*.bin
+*.tar.gz
+*.zip
+output_results/
+~/.metagpt/
+.env
+API_KEY
